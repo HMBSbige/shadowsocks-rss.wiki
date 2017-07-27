@@ -1,11 +1,11 @@
 # 在Windows上安装服务端/客户端
 
-* 安装Python
+* 安装[Python](https://www.python.org/downloads/windows/)
 
 ![](https://raw.githubusercontent.com/shadowsocksrr/shadowsocks-rss/master/img/0b91b9fa-9650-11e4-9782-44526d25f2fa.png)
 
-* 安装 OpenSSL for Windows
-* 安装 git 或 手动下载zip源码包
+* 安装 [OpenSSL for Windows](https://slproweb.com/products/Win32OpenSSL.html)
+* 安装 [git](http://git-scm.com/download/) 或 [手动下载zip源码包](https://github.com/breakwa11/shadowsocks)
 
 ## 获取源代码
 ```
