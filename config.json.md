@@ -32,6 +32,7 @@
 | additional_ports | additional ports for multiuser mode | 多用户模式下配置额外端口 |
 | speed_limit_per_con | rate limit for each connection | 单连接限速，单位KB |
 | speed_limit_per_user | rate limit for each user | 单用户限速，单位KB |
+| black_hostname_list | hostname black list | DNS黑名单 |
 
 
 其中各protocol与obfs介绍参见：[混淆插件说明](https://github.com/breakwa11/shadowsocks-rss/wiki/obfs)
@@ -47,6 +48,15 @@ redirect参数说明：
 dns_ipv6参数说明：
 
 为true则指定服务器优先使用IPv6地址。仅当服务器能访问IPv6地址时可以用，否则会导致有IPv6地址的网站无法打开。
+
+black_hostname_list参数说明：
+
+此参数值为一个由英文`,`分隔的字符串。  
+例如，防止百度定位泄露真实位置的设置方法：  
+```
+"black_hostname_list": "map.baidu.com,imap.baidu.com,shifen.com",
+```
+其中每一个域名都为域名后缀，即`map.baidu.com`就匹配`api.map.baidu.com`、`offnavi.map.baidu.com`、`ulog.imap.baidu.com`。  
 
 一般情况下，只需要修改以下五项即可：
 ```
