@@ -11,8 +11,8 @@ yum install libsodium
 如果想自己编译，那么可以用以下的命令
 ```
 yum -y groupinstall "Development Tools"
-wget https://github.com/jedisct1/libsodium/releases/download/1.0.12/libsodium-1.0.12.tar.gz
-tar xf libsodium-1.0.12.tar.gz && cd libsodium-1.0.12
+wget https://github.com/jedisct1/libsodium/releases/download/1.0.15/libsodium-1.0.15.tar.gz
+tar xf libsodium-1.0.15.tar.gz && cd libsodium-1.0.15
 ./configure && make -j2 && make install
 echo /usr/local/lib > /etc/ld.so.conf.d/usr_local_lib.conf
 ldconfig
@@ -20,8 +20,8 @@ ldconfig
 ubuntu/debian：
 ```
 apt-get install build-essential
-wget https://github.com/jedisct1/libsodium/releases/download/1.0.12/libsodium-1.0.12.tar.gz
-tar xf libsodium-1.0.12.tar.gz && cd libsodium-1.0.12
+wget https://github.com/jedisct1/libsodium/releases/download/1.0.15/libsodium-1.0.15.tar.gz
+tar xf libsodium-1.0.15.tar.gz && cd libsodium-1.0.15
 ./configure && make -j2 && make install
 ldconfig
 ```
