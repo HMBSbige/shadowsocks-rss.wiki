@@ -16,7 +16,7 @@ apt-get install git
 ```
 ### 获取源代码
 ```
-git clone -b manyuser https://github.com/shadowsocksr/shadowsocksr.git
+git clone -b manyuser https://github.com/HMBSbige/shadowsocksr.git
 ```
 执行完毕后此目录会新建一个shadowsocks目录，其中根目录的是多用户版（即数据库版），子目录中的是单用户版。
 
@@ -80,4 +80,4 @@ git pull
 
 如果你的服务端python版本在2.6以下，那么必须更新python到2.6.x或2.7.x版本
 
-其它参见 [https://github.com/breakwa11/shadowsocks-rss/wiki/ulimit](https://github.com/breakwa11/shadowsocks-rss/wiki/ulimit)
+其它参见 [https://github.com/HMBSbige/shadowsocks-rss/wiki/ulimit](https://github.com/HMBSbige/shadowsocks-rss/wiki/ulimit)

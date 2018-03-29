@@ -35,7 +35,7 @@
 | black_hostname_list | hostname black list | DNS黑名单 |
 
 
-其中各protocol与obfs介绍参见：[混淆插件说明](https://github.com/breakwa11/shadowsocks-rss/wiki/obfs)
+其中各protocol与obfs介绍参见：[混淆插件说明](https://github.com/HMBSbige/shadowsocks-rss/wiki/obfs)
 
 注：客户端的protocol和obfs配置必须与服务端的一致，除非服务端配置为兼容插件。
 
@@ -51,12 +51,12 @@ dns_ipv6参数说明：
 
 black_hostname_list参数说明：
 
-此参数值为一个由英文`,`分隔的字符串。  
-例如，防止百度定位泄露真实位置的设置方法：  
+此参数值为一个由英文`,`分隔的字符串。
+例如，防止百度定位泄露真实位置的设置方法：
 ```
 "black_hostname_list": "map.baidu.com,imap.baidu.com,shifen.com",
 ```
-其中每一个域名都为域名后缀，即`map.baidu.com`就匹配`api.map.baidu.com`、`offnavi.map.baidu.com`、`ulog.imap.baidu.com`。  
+其中每一个域名都为域名后缀，即`map.baidu.com`就匹配`api.map.baidu.com`、`offnavi.map.baidu.com`、`ulog.imap.baidu.com`。
 
 一般情况下，只需要修改以下五项即可：
 ```
@@ -93,10 +93,10 @@ black_hostname_list参数说明：
 ```
 按照格式修改端口和密码：
 ```
-    "port_password":{                  
+    "port_password":{
         "80":"password1",       //端口和密码1
-        "443":"password2"       //端口和密码2 
-    },         
+        "443":"password2"       //端口和密码2
+    },
 ```
 如果要为每个端口配置不同的混淆协议，请写入以下配置：
 ```
