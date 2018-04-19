@@ -8,7 +8,7 @@ Wiki：https://github.com/HMBSbige/shadowsocks-rss/wiki
 
 ZeroNet主页：[shadowsocksr.bit](http://127.0.0.1:43110/shadowsocksr.bit)
 
-ShadowsocksR主要分支：[SSR C#](https://github.com/HMBSbige/shadowsocksr-csharp), [SSR python manyuser](https://github.com/HMBSbige/shadowsocksr/tree/manyuser), [SSR-libev](https://github.com/shadowsocksrr/shadowsocksr-libev)
+ShadowsocksR主要分支：[SSR C#](https://github.com/HMBSbige/ShadowsocksR-Windows), [SSR python manyuser](https://github.com/HMBSbige/shadowsocksr/tree/manyuser), [SSR-libev](https://github.com/shadowsocksrr/shadowsocksr-libev)
 
 Android APP: [SSR-android](https://github.com/HMBSbige/shadowsocksr-android)
 

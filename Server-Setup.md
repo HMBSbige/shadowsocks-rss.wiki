@@ -81,7 +81,7 @@ Android客户端，Shadowrocket（iOS客户端之一，iTunes售价$3美元/￥1
 <p>其他原版客户端只能以兼容的方式连接SSR服务器（SSR可兼容SS客户端）。</p>
 <ul>
 <li>
-<a href="https://github.com/HMBSbige/shadowsocksr-csharp">Windows</a> / <a href="https://github.com/shadowsocks/shadowsocks-iOS/wiki/Shadowsocks-for-OSX-Help">OS X</a> / <a href="https://github.com/yichengchen/ShadowsocksX-R">ShadowsocksX-NG</a>
+<a href="https://github.com/HMBSbige/ShadowsocksR-Windows">Windows</a> / <a href="https://github.com/shadowsocks/shadowsocks-iOS/wiki/Shadowsocks-for-OSX-Help">OS X</a> / <a href="https://github.com/yichengchen/ShadowsocksX-R">ShadowsocksX-NG</a>
 </li>
 <li>
 <a href="https://github.com/HMBSbige/shadowsocksr">Linux python</a> / <a href="https://github.com/librehat/shadowsocks-qt5">Linux Qt</a>
