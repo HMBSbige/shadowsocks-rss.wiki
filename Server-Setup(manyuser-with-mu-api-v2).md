@@ -80,4 +80,4 @@ git pull
 
 如果你的服务端python版本在2.6以下，那么必须更新python到2.6.x或2.7.x版本
 
-其它参见 [https://github.com/HMBSbige/shadowsocks-rss/wiki/ulimit](https://github.com/HMBSbige/shadowsocks-rss/wiki/ulimit)
+其它参见 [[ulimit|ulimit]]

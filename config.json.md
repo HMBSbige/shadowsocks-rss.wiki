@@ -35,7 +35,7 @@
 | black_hostname_list | hostname black list | DNS黑名单 |
 
 
-其中各protocol与obfs介绍参见：[混淆插件说明](https://github.com/HMBSbige/shadowsocks-rss/wiki/obfs)
+其中各protocol与obfs介绍参见：[[混淆插件说明|obfs]]
 
 注：客户端的protocol和obfs配置必须与服务端的一致，除非服务端配置为兼容插件。
 
@@ -59,7 +59,7 @@ black_hostname_list参数说明：
 其中每一个域名都为域名后缀，即`map.baidu.com`就匹配`api.map.baidu.com`、`offnavi.map.baidu.com`、`ulog.imap.baidu.com`。
 
 一般情况下，只需要修改以下五项即可：
-```
+```json
 "server_port":8388,        //端口
 "password":"password",     //密码
 "protocol":"origin",       //协议插件
@@ -69,7 +69,7 @@ black_hostname_list参数说明：
 ## 多端口配置
 
 如果要多个用户一起使用的话，请写入以下配置：
-```
+```json
 {
     "server":"0.0.0.0",
     "server_ipv6": "[::]",
@@ -92,14 +92,14 @@ black_hostname_list参数说明：
 }
 ```
 按照格式修改端口和密码：
-```
+```json
     "port_password":{
         "80":"password1",       //端口和密码1
         "443":"password2"       //端口和密码2
     },
 ```
 如果要为每个端口配置不同的混淆协议，请写入以下配置：
-```
+```json
 {
     "server":"0.0.0.0",
     "server_ipv6":"::",

@@ -2,8 +2,9 @@
 
 以下启动脚本均假定shadowsocks-rss安装于/usr/local/shadowsocksr目录，配置文件为/usr/local/shadowsocksr/user-config.json，请按照实际情况自行修改
 
-SysVinit启动脚本，适合CentOS/RHEL6系以及Ubuntu 14.x，Debian7.x
-```
+## SysVinit启动脚本
+适合CentOS/RHEL6系以及Ubuntu 14.x，Debian7.x
+```Shell
 #!/bin/sh
 # chkconfig: 2345 90 10
 # description: Start or stop the Shadowsocks R server
@@ -85,6 +86,7 @@ esac
 exit $RETVAL
 ```
 请将上述脚本保存为/etc/init.d/shadowsocks
+
 CentOS/RHEL6 执行:
 ```
 chmod 755 /etc/init.d/shadowsocks && chkconfig --add shadowsocks && service shadowsocks start
@@ -93,10 +95,11 @@ Ubuntu 14.x，Debian7.x 执行:
 ```
 chmod 755 /etc/init.d/shadowsocks ; update-rc.d shadowsocks defaults ; service shadowsocks start
 ```
-systemd脚本，适用于CentOS/RHEL7以上，Ubuntu 15以上，Debian8以上
+## systemd脚本
+适用于CentOS/RHEL7以上，Ubuntu 15以上，Debian8以上
 
 单用户版
-```
+```INI
 [Unit]
 Description=ShadowsocksR server
 After=network.target
@@ -115,7 +118,7 @@ Restart=always
 WantedBy=multi-user.target
 ```
 多用户版
-```
+```INI
 [Unit]
 Description=ShadowsocksR server
 After=syslog.target
@@ -135,6 +138,6 @@ Restart=always
 [Install]
 WantedBy=multi-user.target
 ```
-请将上述脚本保存为/etc/systemd/system/shadowsocksr.service
+请将上述脚本保存为`/etc/systemd/system/shadowsocksr.service`
 
 并执行`systemctl enable shadowsocksr.service && systemctl start shadowsocksr.service`

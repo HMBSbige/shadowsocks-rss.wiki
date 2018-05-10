@@ -8,28 +8,29 @@
 * 安装 [git](http://git-scm.com/download/) 或 [手动下载zip源码包](https://github.com/HMBSbige/shadowsocksr)
 
 ## 获取源代码
-```
-git clone -b manyuser https://github.com/HMBSbige/shadowsocksr.git
-```
+```git clone -b manyuser https://github.com/HMBSbige/shadowsocksr.git```
+
 执行完毕后会在当前目录新建一个shadowsocksr目录。
 
-进入子目录：
+## 进入子目录：
 ```
 cd shadowsocksr/shadowsocks
 ```
-快捷运行
-```
-python server.py -s server_ip -p 443 -k password -m aes-256-cfb -o http_simple
 
-#说明：-p 端口 -k 密码  -m 加密方式 -o 混淆插件
+### 快捷运行
 ```
+python local.py -s server_ip -p 443 -k password -m aes-256-cfb -o http_simple -O auth_chain_a -G 32
+```
+**说明：-p 端口 -k 密码  -m 加密方式 -o 混淆插件 -O 协议插件 -G 协议参数**
+
 用 -h 查看所有参数。
+
 ### 通过配置文件运行
 
 建立配置文件 ```shadowsocks.json```
 
 写入以下内容：
-```
+```json
 {
     "server":"0.0.0.0",
     "server_ipv6": "::",
@@ -45,12 +46,13 @@ python server.py -s server_ip -p 443 -k password -m aes-256-cfb -o http_simple
 }
 ```
 一般情况下，只需要修改以下三项即可：
-```
+```json
 "server_port":8388,        //端口
 "password":"password",     //密码
 "method":"aes-256-cfb",    //加密方式
 ```
-运行（请自行替换shadowsocks.json文件路径）:
+
+#### 运行（请自行替换shadowsocks.json文件路径）:
 ```
 python server.py -c shadowsocks.json
 ```
@@ -58,19 +60,21 @@ python server.py -c shadowsocks.json
 ```
 python server.py
 ```
-客户端(python版)
+
+## 客户端(python版)
 ```
 python local.py -s server_ip -p 443 -k password -m aes-256-cfb -o http_simple
 
 #说明：-p 端口 -k 密码  -m 加密方式 -o 混淆插件
 ```
 用 -h 查看所有参数。
+
 通过配置文件运行
 
 建立配置文件 ```shadowsocks.json```
 
 写入以下内容：
-```
+```json
 {
     "server":"0.0.0.0",
     "server_ipv6": "::",
